@@ -1,13 +1,6 @@
 {
  "abuDhabi": [
   {
-   "url": "https://images.unsplash.com/photo-1670166151106-6b44797e4c4f?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fEFidSUyMERoYWJpfGVufDF8MHx8fDE3OTExNjY3Mjd8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
-   "credit": "Photo by janith devinda on Unsplash",
-   "license": "",
-   "pageURL": "https://unsplash.com/photos/a-city-skyline-with-a-park-NK_P83I72qc?utm_source=uae_news&utm_medium=referral",
-   "downloadLocation": "https://api.unsplash.com/photos/NK_P83I72qc/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fEFidSUyMERoYWJpfGVufDF8MHx8fDE3OTExNjY3Mjd8MA"
-  },
-  {
    "url": "https://images.unsplash.com/photo-1672324016837-4b803c38fc95?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTJ8fEFidSUyMERoYWJpfGVufDF8MHx8fDE3OTExNjY3Mjd8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
    "credit": "Photo by Yan Ma on Unsplash",
    "license": "",
@@ -160,16 +153,16 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/white-concrete-building-w_DXQ-W8jJc?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/w_DXQ-W8jJc/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OXx8QWJ1JTIwRGhhYml8ZW58MXwwfHx8MTc5MTE2NjcyN3ww"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1670166151106-6b44797e4c4f?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fEFidSUyMERoYWJpfGVufDF8MHx8fDE3OTExNjY3Mjd8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
+   "credit": "Photo by janith devinda on Unsplash",
+   "license": "",
+   "pageURL": "https://unsplash.com/photos/a-city-skyline-with-a-park-NK_P83I72qc?utm_source=uae_news&utm_medium=referral",
+   "downloadLocation": "https://api.unsplash.com/photos/NK_P83I72qc/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fEFidSUyMERoYWJpfGVufDF8MHx8fDE3OTExNjY3Mjd8MA"
   }
  ],
  "dubai": [
-  {
-   "url": "https://images.unsplash.com/photo-1462007895615-c8c073bebcd8?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fER1YmFpfGVufDF8MHx8fDE3OTExNjY3MzV8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
-   "credit": "Photo by Robert Bock on Unsplash",
-   "license": "",
-   "pageURL": "https://unsplash.com/photos/panoramic-photography-of-the-city-during-night-cV4qkkorDFY?utm_source=uae_news&utm_medium=referral",
-   "downloadLocation": "https://api.unsplash.com/photos/cV4qkkorDFY/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fER1YmFpfGVufDF8MHx8fDE3OTExNjY3MzV8MA"
-  },
   {
    "url": "https://images.unsplash.com/photo-1634148551170-d37d021e0cc9?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTN8fER1YmFpfGVufDF8MHx8fDE3OTExNjY3MzV8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
    "credit": "Photo by Faisal Manga on Unsplash",
@@ -358,16 +351,16 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/high-rise-buildings-near-sea-during-daytime-UDsO83Ts6tQ?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/UDsO83Ts6tQ/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OXx8RHViYWl8ZW58MXwwfHx8MTc5MTE2NjczNXww"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1462007895615-c8c073bebcd8?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fER1YmFpfGVufDF8MHx8fDE3OTExNjY3MzV8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
+   "credit": "Photo by Robert Bock on Unsplash",
+   "license": "",
+   "pageURL": "https://unsplash.com/photos/panoramic-photography-of-the-city-during-night-cV4qkkorDFY?utm_source=uae_news&utm_medium=referral",
+   "downloadLocation": "https://api.unsplash.com/photos/cV4qkkorDFY/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fER1YmFpfGVufDF8MHx8fDE3OTExNjY3MzV8MA"
   }
  ],
  "sharjah": [
-  {
-   "url": "https://images.unsplash.com/photo-1611479853417-80d5b7869ddf?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8M3x8U2hhcmphaHxlbnwxfDB8fHwxNzkxMTY2NzQzfDA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
-   "credit": "Photo by Palani selvam on Unsplash",
-   "license": "",
-   "pageURL": "https://unsplash.com/photos/white-concrete-building-during-daytime-VeY4Oyzi0hQ?utm_source=uae_news&utm_medium=referral",
-   "downloadLocation": "https://api.unsplash.com/photos/VeY4Oyzi0hQ/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8M3x8U2hhcmphaHxlbnwxfDB8fHwxNzkxMTY2NzQzfDA"
-  },
   {
    "url": "https://images.unsplash.com/photo-1679197982170-1e1f16411ec2?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OHx8U2hhcmphaHxlbnwxfDB8fHwxNzkxMTY2NzQzfDA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
    "credit": "Photo by Ahmed Aldaie on Unsplash",
@@ -500,16 +493,16 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/body-of-water-near-city-buildings-during-daytime-N0apqUzaOzU?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/N0apqUzaOzU/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8Mnx8U2hhcmphaHxlbnwxfDB8fHwxNzkxMTY2NzQzfDA"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1611479853417-80d5b7869ddf?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8M3x8U2hhcmphaHxlbnwxfDB8fHwxNzkxMTY2NzQzfDA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
+   "credit": "Photo by Palani selvam on Unsplash",
+   "license": "",
+   "pageURL": "https://unsplash.com/photos/white-concrete-building-during-daytime-VeY4Oyzi0hQ?utm_source=uae_news&utm_medium=referral",
+   "downloadLocation": "https://api.unsplash.com/photos/VeY4Oyzi0hQ/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8M3x8U2hhcmphaHxlbnwxfDB8fHwxNzkxMTY2NzQzfDA"
   }
  ],
  "ajman": [
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ajman_corniche_mosque._-_panoramio.jpg/1920px-Ajman_corniche_mosque._-_panoramio.jpg",
-   "credit": "Mahmoud Farrag",
-   "license": "CC BY 3.0",
-   "pageURL": "https://commons.wikimedia.org/w/index.php?curid=53506169",
-   "downloadLocation": null
-  },
   {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Ajman_Aerial_2009.jpg/1920px-Ajman_Aerial_2009.jpg",
    "credit": "This photo was taken by Anton Zelenov. Please cred",
@@ -579,16 +572,16 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/blue-beach-UQBrKTaiL9s?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/UQBrKTaiL9s/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8N3x8QWptYW58ZW58MXwwfHx8MTc5MTE2Njc1MXww"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Ajman_corniche_mosque._-_panoramio.jpg/1920px-Ajman_corniche_mosque._-_panoramio.jpg",
+   "credit": "Mahmoud Farrag",
+   "license": "CC BY 3.0",
+   "pageURL": "https://commons.wikimedia.org/w/index.php?curid=53506169",
+   "downloadLocation": null
   }
  ],
  "ummAlQuwain": [
-  {
-   "url": "https://images.unsplash.com/photo-1764583885014-954026d00c00?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8Nnx8VW1tJTIwQWwlMjBRdXdhaW58ZW58MXwwfHx8MTc5MTE2Njc1N3ww&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
-   "credit": "Photo by Vanburn Gonsalves on Unsplash",
-   "license": "",
-   "pageURL": "https://unsplash.com/photos/traditional-white-buildings-with-palm-tree-shadows-amLGkoD9wM4?utm_source=uae_news&utm_medium=referral",
-   "downloadLocation": "https://api.unsplash.com/photos/amLGkoD9wM4/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8Nnx8VW1tJTIwQWwlMjBRdXdhaW58ZW58MXwwfHx8MTc5MTE2Njc1N3ww"
-  },
   {
    "url": "https://images.unsplash.com/photo-1764583885110-cedd95d342b7?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8N3x8VW1tJTIwQWwlMjBRdXdhaW58ZW58MXwwfHx8MTc5MTE2Njc1N3ww&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
    "credit": "Photo by Vanburn Gonsalves on Unsplash",
@@ -658,16 +651,16 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/white-airliner-under-blue-sky-during-daytime-NJGt26xuBqY?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/NJGt26xuBqY/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8M3x8VW1tJTIwQWwlMjBRdXdhaW58ZW58MXwwfHx8MTc5MTE2Njc1N3ww"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1764583885014-954026d00c00?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8Nnx8VW1tJTIwQWwlMjBRdXdhaW58ZW58MXwwfHx8MTc5MTE2Njc1N3ww&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
+   "credit": "Photo by Vanburn Gonsalves on Unsplash",
+   "license": "",
+   "pageURL": "https://unsplash.com/photos/traditional-white-buildings-with-palm-tree-shadows-amLGkoD9wM4?utm_source=uae_news&utm_medium=referral",
+   "downloadLocation": "https://api.unsplash.com/photos/amLGkoD9wM4/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8Nnx8VW1tJTIwQWwlMjBRdXdhaW58ZW58MXwwfHx8MTc5MTE2Njc1N3ww"
   }
  ],
  "rasAlKhaimah": [
-  {
-   "url": "https://images.unsplash.com/photo-1710056057615-28ba6d6d4bf0?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OXx8UmFzJTIwQWwlMjBLaGFpbWFofGVufDF8MHx8fDE3OTExNjY3NjJ8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
-   "credit": "Photo by Max Tcvetkov on Unsplash",
-   "license": "",
-   "pageURL": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-lots-of-trees-DIZ3znk_ffo?utm_source=uae_news&utm_medium=referral",
-   "downloadLocation": "https://api.unsplash.com/photos/DIZ3znk_ffo/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OXx8UmFzJTIwQWwlMjBLaGFpbWFofGVufDF8MHx8fDE3OTExNjY3NjJ8MA"
-  },
   {
    "url": "https://images.unsplash.com/photo-1740862380009-b9073b0c723d?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MTB8fFJhcyUyMEFsJTIwS2hhaW1haHxlbnwxfDB8fHwxNzkxMTY2NzYyfDA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
    "credit": "Photo by Giovanni Nehme on Unsplash",
@@ -758,16 +751,16 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/a-view-of-a-mountain-range-in-the-desert-Mrw7JPKEI5Q?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/Mrw7JPKEI5Q/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OHx8UmFzJTIwQWwlMjBLaGFpbWFofGVufDF8MHx8fDE3OTExNjY3NjJ8MA"
+  },
+  {
+   "url": "https://images.unsplash.com/photo-1710056057615-28ba6d6d4bf0?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OXx8UmFzJTIwQWwlMjBLaGFpbWFofGVufDF8MHx8fDE3OTExNjY3NjJ8MA&ixlib=rb-4.1.0&w=1920&q=80&fm=jpg&fit=max",
+   "credit": "Photo by Max Tcvetkov on Unsplash",
+   "license": "",
+   "pageURL": "https://unsplash.com/photos/an-aerial-view-of-a-city-with-lots-of-trees-DIZ3znk_ffo?utm_source=uae_news&utm_medium=referral",
+   "downloadLocation": "https://api.unsplash.com/photos/DIZ3znk_ffo/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8OXx8UmFzJTIwQWwlMjBLaGFpbWFofGVufDF8MHx8fDE3OTExNjY3NjJ8MA"
   }
  ],
  "fujairah": [
-  {
-   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Al_Bithnah_Fort%2C_Fujairah%2C_UAE.jpg/1920px-Al_Bithnah_Fort%2C_Fujairah%2C_UAE.jpg",
-   "credit": "Mike 'fasmike' Che",
-   "license": "CC BY-SA 3.0",
-   "pageURL": "https://commons.wikimedia.org/w/index.php?curid=30438532",
-   "downloadLocation": null
-  },
   {
    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg/1920px-Fujairah_Fort_Side_View%2C_Fujairah%2C_UAE.jpg",
    "credit": "Mike Che",
@@ -872,6 +865,13 @@
    "license": "",
    "pageURL": "https://unsplash.com/photos/golden-sunset-over-silhouetted-mountain-ranges-bl35Rw2BcRI?utm_source=uae_news&utm_medium=referral",
    "downloadLocation": "https://api.unsplash.com/photos/bl35Rw2BcRI/download?ixid=M3wxMDkyODY5fDB8MXxzZWFyY2h8MzB8fEZ1amFpcmFofGVufDF8MHx8fDE3OTExNjY3Njh8MA"
+  },
+  {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Al_Bithnah_Fort%2C_Fujairah%2C_UAE.jpg/1920px-Al_Bithnah_Fort%2C_Fujairah%2C_UAE.jpg",
+   "credit": "Mike 'fasmike' Che",
+   "license": "CC BY-SA 3.0",
+   "pageURL": "https://commons.wikimedia.org/w/index.php?curid=30438532",
+   "downloadLocation": null
   }
  ]
 }
